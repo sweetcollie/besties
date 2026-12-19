@@ -10,5 +10,5 @@
   Kevin yangle y yo yayayayyy!!
 
 <p align="center">
-  <img src="NOMBRE-DE-TU-GIF.gif" width="120">
+  <img src="mibesties.png" width="500">
 </p>
